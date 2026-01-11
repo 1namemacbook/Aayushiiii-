@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aayushiiii ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease;
+      max-width: 90%;
+    }
+    h1 {
+      color: #ff4d6d;
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.1em;
+      color: #444;
+      margin: 20px 0;
+    }
+    .heart {
+      font-size: 70px;
+      animation: beat 1s infinite;
+    }
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      background: #ff4d6d;
+      color: white;
+    }
+    button:hover {
+      background: #e63950;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.3); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="heart">❤️</div>
+    <h1>Aayushiiii</h1>
+    <p>
+      From the moment you came into my life,<br>
+      everything became more beautiful.<br><br>
+      Your smile, your presence, your vibe —  
+      it all means more to me than words can explain.
+    </p>
+    <p><b>Will you be mine? 💕</b></p>
+    <button onclick="yes()">YES 💖</button>
+    <button onclick="yes()">ALWAYS YES 😘</button>
+  </div>
+
+  <script>
+    function yes() {
+      document.body.innerHTML = `
+        <div style="display:flex;justify-content:center;align-items:center;height:100vh;
+        background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+        font-family:Segoe UI;text-align:center;">
+          <h1 style="color:white;font-size:3em;">
+            I knew it 😍❤️<br>
+            You just made me the happiest person alive 💕
+          </h1>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
